@@ -98,8 +98,8 @@ Nathan VanBenschoten, et all. (2022). Enabling the Next Generation of Multi-Regi
 https://doi.org/10.1145/3514221.3526053. https://www.cockroachlabs.com/pdf/SIGMOD2022.pdf
 
 
-Ubuntu. About time synchronization. https://ubuntu.com/server/docs/explanation/networking/about-time-synchronisation/
+Ubuntu Server. (2026) About time synchronization. Ubuntu Official Documentation. https://ubuntu.com/server/docs/explanation/networking/about-time-synchronisation/
 
 
-Debian. chrony README. https://browse.dgit.debian.org/chrony.git/plain/README
+Richard P. Curnow y Miroslav Lichvar. (2022) Chrony. Debian. Gitlab Repository. https://browse.dgit.debian.org/chrony.git/plain/README
 
