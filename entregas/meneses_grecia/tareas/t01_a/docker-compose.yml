@@ -1,0 +1,28 @@
+services:
+  server:
+    build:
+      context: .
+      dockerfile: Dockerfile.server
+    container_name: svc-server
+    ports:
+      - "8080:8080"     # REST
+      - "50051:50051"   # gRPC
+    networks:
+      - svcnet
+
+  client:
+    build:
+      context: .
+      dockerfile: Dockerfile.client
+    container_name: svc-client
+    environment:
+      REST_URL: http://server:8080
+      GRPC_ADDR: server:50051
+    depends_on:
+      - server
+    networks:
+      - svcnet
+
+networks:
+  svcnet:
+    driver: bridge
