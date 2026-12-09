@@ -32,3 +32,9 @@ La causa más común es que la entrega quedó en una rama vieja o en una carpeta
 nombre, y se resuelve rápido.
 
 El corte más reciente es el del **14 de noviembre** (`P00-L10-corte-14nov.xlsx`): todo lo cerrado hasta la S11, la T04 y la Lectura 10, con las entregas y correcciones que llegaron entre el 7 y el 14 de noviembre.
+
+## Entrevista técnica (S14)
+
+`S14-entrevista-tecnica.xlsx` trae, por número de cuenta, tu nota de la entrevista técnica:
+los puntos sobre 8 (cuatro preguntas de 0 a 2), la calificación llevada a 10 y una
+retroalimentación con lo que te salió bien y lo que te conviene repasar. **NP** = no presentó.
